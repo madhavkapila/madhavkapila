@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Stacking metrics with gabru swagger, but this heart stays forever soft for you."
+> "Crushing the systems with gabru swagger, but my heart stays entirely soft for you."
 ```
 
 <div align="center">
