@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Lethal with the code, but this gabru’s heart stays hopelessly soft for you."
+> "Cold logic for the vectors, but this gabru’s heart beats soft for you."
 ```
 
 <div align="center">
