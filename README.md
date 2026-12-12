@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "No commits today; just a soft-hearted gabru quietly engineering a billion-dollar tomorrow."
+> "Trophies stacked with gabru swagger, but this heart stays hopelessly soft for you."
 ```
 
 <div align="center">
