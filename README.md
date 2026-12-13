@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Trophies stacked with gabru swagger, but this heart stays hopelessly soft for you."
+> "Vectors synced with gabru swagger, par dil hamesha naram te sacha rakhida."
 ```
 
 <div align="center">
