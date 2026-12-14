@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Vectors synced with gabru swagger, par dil hamesha naram te sacha rakhida."
+> "Zero commits today; gabru’s plotting billion-dollar dreams with a heart full of love."
 ```
 
 <div align="center">
