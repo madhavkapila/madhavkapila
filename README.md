@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Compiling heavy systems with gabru swagger, but keeping this heart effortlessly soft."
+> "Vectors aligned with a gabru’s swagger, but dil stays forever soft."
 ```
 
 <div align="center">
