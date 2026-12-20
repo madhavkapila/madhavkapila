@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Vectors aligned with a gabru’s swagger, but dil stays forever soft."
+> "Compiling backends and heavy thoughts. O(1) focus."
 ```
 
 <div align="center">
