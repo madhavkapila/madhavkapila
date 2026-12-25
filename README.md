@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Unstoppable gabru ruling the grind, but this heart stays forever soft."
+> "Vectors recompile kite te streak sambhali; robb gabru da, par dil hamesha naram."
 ```
 
 <div align="center">
