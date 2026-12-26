@@ -19,7 +19,7 @@
 $ madhav --status --verbose
 > [INIT] Loading weights from local vector DB...
 > [INFO] Booting Active Agent on Gemma 3 cluster...
-> "Vectors recompile kite te streak sambhali; robb gabru da, par dil hamesha naram."
+> "Compiling backends and heavy thoughts. O(1) focus."
 ```
 
 <div align="center">
